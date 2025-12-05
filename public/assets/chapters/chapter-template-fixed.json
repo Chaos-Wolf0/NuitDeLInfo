@@ -1,0 +1,154 @@
+{
+  "chapter_id": "chapter-template-fixed",
+  "title": "Template Chapter (fixed)",
+  "start_scene": "intro",
+
+  "scenes": [
+    {
+      "id": "intro",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Dans quelques jours, je vais découvrir mon nouveau lycée où j’ai été transféré cette année." },
+          { "speaker": "Narrateur", "line": "J’espère que ça va bien se passer…" }
+        ]
+      },
+      "background": "public/assets/backgrounds/IMG_3024.jpg",
+      "character": "public/assets/NPC/Alyssa_Neutre.png",
+      "next_scene": "scene-chambre"
+    },
+
+    {
+      "id": "scene-chambre",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Je me réveille dans ma chambre. Mon téléphone est posé à côté de moi." },
+          { "speaker": "Narrateur", "line": "Est-ce une bonne idée de commencer ma journée avec lui ?" }
+        ]
+      },
+      "background": "public/assets/backgrounds/IMG_3027.jpg",
+      "character": null,
+      "choix": {
+        "options": [
+          { "text": "Me réveiller sans téléphone.", "next_scene": "scene-chambre-reponse1" },
+          { "text": "Regarder 5 minutes.", "next_scene": "scene-chambre-reponse2" },
+          { "text": "Rester au lit et scroller.", "next_scene": "scene-chambre-reponse3" }
+        ]
+      }
+    },
+
+    {
+      "id": "scene-chambre-reponse1",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Je me lève tôt et fais les tâches ménagères avant de commencer ma journée." } ] },
+      "background": "public/assets/backgrounds/IMG_3028.jpg",
+      "character": "public/assets/NPC/Florian_Content.png",
+      "next_scene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-chambre-reponse2",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Tu regardes rapidement ton téléphone et te prépares." } ] },
+      "background": "public/assets/backgrounds/IMG_3029.jpg",
+      "character": "public/assets/NPC/Alyssa_Pense.png",
+      "next_scene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-chambre-reponse3",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Tu restes au lit et scrolles encore un moment…" } ] },
+      "background": "public/assets/backgrounds/IMG_3030.jpg",
+      "character": "public/assets/NPC/Aswin_Pensif.png",
+      "next_scene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-pc-visio",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Quelques heures plus tard… Je contacte le directeur." },
+          { "speaker": "Narrateur", "line": "dring… dring…" },
+          { "speaker": "Responsable", "line": "Bonjour [nom_joueur], ravi de pouvoir parler avec toi." },
+          { "speaker": "Joueur", "line": "Bonjour monsieur, moi de même." },
+          { "speaker": "Responsable", "line": "Comme tu es nouveau, j’ai pensé qu’on pourrait organiser une réunion en visio pour t’aider à t’intégrer." }
+        ]
+      },
+      "background": "public/assets/backgrounds/IMG_3032.jpg",
+      "character": "public/assets/NPC/Saul_Normal-2.png",
+      "choix": {
+        "options": [
+          { "text": "Préférer une rencontre en personne.", "next_scene": "scene-pc-visio-reponse1" },
+          { "text": "Comme vous voulez.", "next_scene": "scene-pc-visio-reponse2" },
+          { "text": "Préférer la visio parce que c’est pratique.", "next_scene": "scene-pc-visio-reponse3" }
+        ]
+      }
+    },
+
+    {
+      "id": "scene-pc-visio-reponse1",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Je pense qu'une rencontre en personne m’aiderait à créer des liens." } ] },
+      "background": "public/assets/backgrounds/IMG_3024.jpg",
+      "character": "public/assets/NPC/Saul_Content.png",
+      "next_scene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-visio-reponse2",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Comme vous voulez, je m’adapte." } ] },
+      "background": "public/assets/backgrounds/IMG_3027.jpg",
+      "character": "public/assets/NPC/Alyssa_Reflechi.png",
+      "next_scene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-visio-reponse3",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "La visio me convient, c’est très pratique." } ] },
+      "background": "public/assets/backgrounds/IMG_3028.jpg",
+      "character": "public/assets/NPC/Saul_Pensif.png",
+      "next_scene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-notifs",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Responsable", "line": "Dans notre établissement, la règle n°1 c'est de couper les notifications ou éteindre son téléphone." },
+          { "speaker": "Responsable", "line": "Ainsi, tout le monde reste concentré." }
+        ]
+      },
+      "background": "public/assets/backgrounds/IMG_3029.jpg",
+      "character": "public/assets/NPC/Saul_Inquiet.png",
+      "choix": {
+        "options": [
+          { "text": "J’éteins mon téléphone.", "next_scene": "scene-pc-notifs-reponse1" },
+          { "text": "Je garde mon téléphone allumé.", "next_scene": "scene-pc-notifs-reponse2" }
+        ]
+      }
+    },
+
+    {
+      "id": "scene-pc-notifs-reponse1",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "D'accord, j’éteins mon téléphone." } ] },
+      "background": "public/assets/backgrounds/IMG_3030.jpg",
+      "character": "public/assets/NPC/Florian_Fier.png",
+      "next_scene": "end"
+    },
+
+    {
+      "id": "scene-pc-notifs-reponse2",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Ok, je garde mon téléphone allumé…" } ] },
+      "background": "public/assets/backgrounds/IMG_3032.jpg",
+      "character": "public/assets/NPC/Alyssa_Surprise.png",
+      "next_scene": "end"
+    },
+
+    {
+      "id": "end",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Fin de la première matinée." }
+        ]
+      },
+      "background": "public/assets/backgrounds/IMG_3024.jpg",
+      "character": "public/assets/NPC/Aswin_Surpris.png"
+    }
+  ]
+}

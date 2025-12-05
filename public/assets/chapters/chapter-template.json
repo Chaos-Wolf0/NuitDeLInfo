@@ -1,0 +1,448 @@
+{
+  "chapter_id": "chapter-template",
+  "title": "Template Chapter",
+  "start_scene": "intro",
+  "scenes": [
+    {
+      "id": "intro",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Dans quelques jours, je vais découvrir mon nouveau lycée où j’ai été transféré cette année." },
+          { "speaker": "Narrateur", "line": "J’espère que ça va bien se passer…" }
+        ]
+      },
+      "background": "img/bg/lycee_entree.png",
+      "character": null,
+      "next_scene": "scene-chambre"
+    },
+
+    {
+      "chapter_id": "chapter-template",
+      "title": "Template Chapter",
+      "start_scene": "intro",
+      "scenes": [
+        {
+          "id": "intro",
+          "discussion": {
+            "dialogue": [
+              { "speaker": "Narrateur", "line": "Dans quelques jours, je vais découvrir mon nouveau lycée où j’ai été transféré cette année." },
+              { "speaker": "Narrateur", "line": "J’espère que ça va bien se passer…" }
+            ]
+          },
+          "background": "img/bg/lycee_entree.png",
+          "character": null,
+          "next_scene": "scene-chambre"
+        },
+
+        {
+          "id": "scene-chambre",
+          "discussion": {
+            "dialogue": [
+              { "speaker": "Narrateur", "line": "Je me réveille dans ma chambre. Mon téléphone est posé à côté de moi." },
+              { "speaker": "Narrateur", "line": "Est-ce une bonne idée de commencer ma journée avec lui ?" }
+            ]
+          },
+          "background": "img/bg/chambre_matin.png",
+          "character": null,
+          "choix": {
+            "options": [
+              { "text": "Me réveiller sans téléphone.", "next_scene": "scene-chambre-reponse1" },
+              { "text": "Regarder 5 minutes.", "next_scene": "scene-chambre-reponse2" },
+              { "text": "Rester au lit et scroller.", "next_scene": "scene-chambre-reponse3" }
+            ]
+          }
+        },
+
+        {
+          "id": "scene-chambre-reponse1",
+          "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Je me lève tôt et fais les tâches ménagères avant de commencer ma journée." } ] },
+          "background": "img/bg/chambre_matin.png",
+          "character": null,
+          "next_scene": "scene-pc-visio"
+        },
+
+        {
+          "id": "scene-chambre-reponse2",
+          "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Tu regardes rapidement ton téléphone et te prépares." } ] },
+          "background": "img/bg/chambre_matin.png",
+          "character": null,
+          "next_scene": "scene-pc-visio"
+        },
+
+        {
+          "id": "scene-chambre-reponse3",
+          "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Tu restes au lit et scroller un peu plus longtemps." } ] },
+          "background": "img/bg/chambre_matin.png",
+          "character": null,
+          "next_scene": "scene-pc-visio"
+        },
+
+        {
+          "id": "scene-pc-visio",
+          "discussion": {
+            "dialogue": [
+              { "speaker": "Narrateur", "line": "Quelques heures plus tard… Je contacte le directeur." },
+              { "speaker": "Narrateur", "line": "dring… dring…" },
+              { "speaker": "Responsable", "line": "Bonjour [nom_joueur], ravi de pouvoir parler avec toi." },
+              { "speaker": "Joueur", "line": "Bonjour monsieur, moi de même." },
+              { "speaker": "Responsable", "line": "Comme tu es nouveau, j’ai pensé qu’on pourrait organiser une réunion en visio pour t’aider à t’intégrer." }
+            ]
+          },
+          "background": "img/bg/pc_bureau.png",
+          "character": "img/characters/responsable_neutral.png",
+          "choix": {
+            "options": [
+              { "text": "Préférer une rencontre en personne.", "next_scene": "scene-pc-visio-reponse1" },
+              { "text": "Comme vous voulez.", "next_scene": "scene-pc-visio-reponse2" },
+              { "text": "Préférer la visio parce que c’est pratique.", "next_scene": "scene-pc-visio-reponse3" }
+            ]
+          }
+        },
+
+        {
+          "id": "scene-pc-visio-reponse1",
+          "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Je préfère une rencontre en personne pour créer des liens." } ] },
+          "background": "img/bg/lycee_cour.png",
+          "character": null,
+          "next_scene": "scene-pc-notifs"
+        },
+
+        {
+          "id": "scene-pc-visio-reponse2",
+          "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Comme vous voulez, je m’adapte." } ] },
+          "background": "img/bg/lycee_cour.png",
+          "character": null,
+          "next_scene": "scene-pc-notifs"
+        },
+
+        {
+          "id": "scene-pc-visio-reponse3",
+          "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "La visio me convient, c’est pratique." } ] },
+          "background": "img/bg/lycee_cour.png",
+          "character": null,
+          "next_scene": "scene-pc-notifs"
+        },
+
+        {
+          "id": "scene-pc-notifs",
+          "discussion": {
+            "dialogue": [
+              { "speaker": "Responsable", "line": "Dans notre établissement, la règle n°1 c'est de couper les notifications ou éteindre son téléphone." },
+              { "speaker": "Responsable", "line": "Ainsi, tout le monde reste concentré." }
+            ]
+          },
+          "background": "img/bg/salle_classe.png",
+          "character": "img/characters/responsable_smile.png",
+          "choix": {
+            "options": [
+              { "text": "J’éteins mon téléphone.", "next_scene": "scene-pc-notifs-reponse1" },
+              { "text": "Je garde mon téléphone allumé.", "next_scene": "scene-pc-notifs-reponse2" }
+            ]
+          }
+        },
+
+        {
+          "id": "scene-pc-notifs-reponse1",
+          "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "D'accord, j’éteins mon téléphone." } ] },
+          "background": "img/bg/salle_classe.png",
+          "character": null,
+          "next_scene": "end"
+        },
+
+        {
+          "id": "scene-pc-notifs-reponse2",
+          "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Ok, je garde mon téléphone allumé…" } ] },
+          "background": "img/bg/salle_classe.png",
+          "character": null,
+          "next_scene": "end"
+        }
+
+      ]
+    }
+
+    {
+      "id": "scene-chambre-reponse1",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Je me lève tôt et fais les tâches ménagères avant de commencer ma journée." } ] },
+      "background": "img/bg/chambre_matin.png",
+      "character": null,
+      "next_scene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-chambre-reponse2",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Tu regardes rapidement ton téléphone et te prépares." } ] },
+      "background": "img/bg/chambre_matin.png",
+      "character": null,
+      "next_scene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-chambre-reponse3",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Tu restes au lit et scroller un peu plus longtemps." } ] },
+      "background": "img/bg/chambre_matin.png",
+      "character": null,
+      "next_scene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-pc-visio",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Quelques heures plus tard… Je contacte le directeur." },
+          { "speaker": "Narrateur", "line": "dring… dring…" },
+          { "speaker": "Responsable", "line": "Bonjour [nom_joueur], ravi de pouvoir parler avec toi." },
+          { "speaker": "Joueur", "line": "Bonjour monsieur, moi de même." },
+          { "speaker": "Responsable", "line": "Comme tu es nouveau, j’ai pensé qu’on pourrait organiser une réunion en visio pour t’aider à t’intégrer." }
+        ]
+      },
+      "background": "img/bg/pc_bureau.png",
+      "character": "img/characters/responsable_neutral.png",
+      "choix": {
+        "options": [
+          { "text": "Préférer une rencontre en personne.", "next_scene": "scene-pc-visio-reponse1" },
+          { "text": "Comme vous voulez.", "next_scene": "scene-pc-visio-reponse2" },
+          { "text": "Préférer la visio parce que c’est pratique.", "next_scene": "scene-pc-visio-reponse3" }
+        ]
+      }
+    },
+
+    {
+      "id": "scene-pc-visio-reponse1",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Je préfère une rencontre en personne pour créer des liens." } ] },
+      "background": "img/bg/lycee_cour.png",
+      "character": null,
+      "next_scene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-visio-reponse2",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Comme vous voulez, je m’adapte." } ] },
+      "background": "img/bg/lycee_cour.png",
+      "character": null,
+      "next_scene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-visio-reponse3",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "La visio me convient, c’est pratique." } ] },
+      "background": "img/bg/lycee_cour.png",
+      "character": null,
+      "next_scene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-notifs",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Responsable", "line": "Dans notre établissement, la règle n°1 c'est de couper les notifications ou éteindre son téléphone." },
+          { "speaker": "Responsable", "line": "Ainsi, tout le monde reste concentré." }
+        ]
+      },
+      "background": "img/bg/salle_classe.png",
+      "character": "img/characters/responsable_smile.png",
+      "choix": {
+        "options": [
+          { "text": "J’éteins mon téléphone.", "next_scene": "scene-pc-notifs-reponse1" },
+          { "text": "Je garde mon téléphone allumé.", "next_scene": "scene-pc-notifs-reponse2" }
+        ]
+      }
+    },
+
+    {
+      "id": "scene-pc-notifs-reponse1",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "D'accord, j’éteins mon téléphone." } ] },
+      "background": "img/bg/salle_classe.png",
+      "character": null,
+      "next_scene": "end"
+    },
+
+    {
+      "id": "scene-pc-notifs-reponse2",
+      "discussion": { "dialogue": [ { "speaker": "Joueur", "line": "Ok, je garde mon téléphone allumé…" } ] },
+      "background": "img/bg/salle_classe.png",
+      "character": null,
+      "next_scene": "end"
+    },
+
+    {
+      "id": "end",
+      "discussion": { "dialogue": [ { "speaker": "Narrateur", "line": "Fin de la première matinée." } ] },
+      "background": "img/bg/lycee_entree.png",
+      "character": null
+    }
+
+  ]
+}
+{
+  "chapter_id": "chapter-template",
+  "title": "Template Chapter",
+  "start_scene": "intro",
+  "scenes": [
+    {
+      "id": "intro",
+      "discussion": {
+        "dialogue": [
+          {
+            "speaker": "Narrateur",
+            "line": "Dans quelques jours, je vais découvrir mon nouveau lycée où j’ai été transféré cette année."
+          },
+          {
+            "speaker": "Narrateur",
+            "line": "J’espère que ça va bien se passer…"
+          }
+        ]
+      },
+      "background": "img/bg/lycee_entree.png",
+      "character": null,
+      "nextScene": "scene-chambre",
+          "choix": {
+            "options": [
+              { "text": "Préférer une rencontre en personne.", "next_scene": "scene-pc-visio-reponse1" },
+              { "text": "Comme vous voulez.", "next_scene": "scene-pc-visio-reponse2" },
+              { "text": "Préférer la visio parce que c’est pratique.", "next_scene": "scene-pc-visio-reponse3" }
+            ]
+          }
+      "id": "scene-chambre",
+  
+    
+    {
+      "id": "scene-chambre-reponse1",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Je me lève tôt et fais les tâches ménagères avant de commencer ma journée." }
+        ]
+      },
+      "background": "img/bg/chambre_matin.png",
+      "character": null,
+      "nextScene": "scene-pc-visio"
+    },
+
+    {
+      "id": "scene-pc-visio",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Quelques heures plus tard… Je contacte le directeur." },
+          { "speaker": "Narrateur", "line": "dring… dring…" },
+          { "speaker": "Responsable", "line": "Bonjour [nom_joueur], ravi de pouvoir parler avec toi." },
+          { "speaker": "Joueur", "line": "Bonjour monsieur, moi de même." },
+          {
+            "speaker": "Responsable",
+            "line": "Comme tu es nouveau, j’ai pensé qu’on pourrait organiser une réunion en visio pour t’aider à t’intégrer."
+          }
+        ]
+      },
+      "background": "img/bg/pc_bureau.png",
+      "character": "img/characters/responsable_neutral.png",
+      "nextScene": "scene-pc-visio-choix"
+    },
+
+    {
+      "id": "scene-pc-visio-choix",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Quelle réponse donner ?" }
+        ],
+        "choix1": {
+          "texte": "Préférer une rencontre en personne.",
+          "id_scene_suivante": "scene-pc-visio-reponse1"
+        },
+        "choix2": {
+          "texte": "Comme vous voulez.",
+          "id_scene_suivante": "scene-pc-visio-reponse2"
+        },
+        "choix3": {
+          "texte": "Préférer la visio parce que c’est pratique.",
+          "id_scene_suivante": "scene-pc-visio-reponse3"
+        }
+      },
+      "background": "img/bg/pc_bureau.png",
+      "character": "img/characters/responsable_neutral.png"
+    },
+
+    {
+      "id": "scene-pc-visio-reponse1",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Joueur", "line": "Je préfère une rencontre en personne pour créer des liens." }
+        ]
+      },
+      "background": "img/bg/lycee_cour.png",
+      "character": null,
+      "nextScene": "scene-pc-notifs"
+    },
+
+    {
+      "id": "scene-pc-notifs",
+      "discussion": {
+        "dialogue": [
+          {
+            "speaker": "Responsable",
+            "line": "Dans notre établissement, la règle n°1 c'est de couper les notifications ou éteindre son téléphone."
+          },
+          {
+            "speaker": "Responsable",
+            "line": "Ainsi, tout le monde reste concentré."
+          }
+        ]
+      },
+      "background": "img/bg/salle_classe.png",
+      "character": "img/characters/responsable_smile.png",
+        "next_scene": "scene-pc-notifs-choix"
+    },
+
+    {
+      "id": "scene-pc-notifs-choix",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Que fais-tu ?" }
+        ],
+        "choix1": {
+          "texte": "J’éteins mon téléphone.",
+          "id_scene_suivante": "scene-pc-notifs-reponse1"
+        },
+        "choix2": {
+          "texte": "Je garde mon téléphone allumé.",
+          "id_scene_suivante": "scene-pc-notifs-reponse2"
+        }
+      },
+      "background": "img/bg/salle_classe.png",
+      "character": "img/characters/responsable_smile.png"
+    },
+
+    {
+      "id": "scene-pc-notifs-reponse1",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Joueur", "line": "D'accord, j’éteins mon téléphone." }
+        ]
+      },
+      "background": "img/bg/salle_classe.png",
+      "character": null,
+      "nextScene": "end"
+    },
+
+    {
+      "id": "scene-pc-notifs-reponse2",
+      "discussion": {
+      "dialogue": [
+          { "speaker": "Joueur", "line": "Ok, je garde mon téléphone allumé…" }
+        ]
+      },
+      "background": "img/bg/salle_classe.png",
+      "character": null,
+      "nextScene": "end"
+    },
+
+    {
+      "id": "end",
+      "discussion": {
+        "dialogue": [
+          { "speaker": "Narrateur", "line": "Fin de la première matinée." }
+        ]
+      },
+      "background": "img/bg/lycee_entree.png",
+      "character": null
+    }
+
+  ]
+}

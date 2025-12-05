@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Template Chapter",
+    "start": "scene-1"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "background": "forest",
+      "portrait": { "actor": "alice", "expression": "neutral", "position": "right" },
+      "speaker": "Alice",
+      "text": [
+        "This is a template scene for testing.",
+        "Click the choice to return to the menu."
+      ],
+      "choices": [
+        { "text": "Return to menu", "next": "end" }
+      ]
+    }
+  ]
+}

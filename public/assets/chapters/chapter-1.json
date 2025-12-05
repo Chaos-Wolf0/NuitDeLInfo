@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Chapter 1",
+    "start": "scene-1"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "background": "forest",
+      "portrait": { "actor": "alice", "expression": "neutral", "position": "right" },
+      "speaker": "Alice",
+      "text": [
+        "What a beautiful day in the forest!",
+        "The birds are singing."
+      ],
+      "choices": [
+        {
+          "text": "Explore deeper into the forest",
+          "next": "scene-2"
+        },
+        {
+          "text": "Set up a camp here",
+          "next": "scene-3"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "background": "deep_forest",
+      "portrait": { "actor": "bob", "expression": "happy", "position": "left" },
+      "speaker": "Bob",
+      "text": [ "We should be careful.", "Something feels strange..." ],
+      "choices": [ { "text": "Go back", "next": "scene-1" } ]
+    },
+    {
+      "id": "scene-3",
+      "background": "camp",
+      "portrait": { "actor": "alice", "expression": "smile", "position": "right" },
+      "speaker": "Alice",
+      "text": [ "This spot looks good for tonight.", "Let's set up!" ],
+      "choices": [ { "text": "Continue", "next": "end" } ]
+    }
+  ]
+}
